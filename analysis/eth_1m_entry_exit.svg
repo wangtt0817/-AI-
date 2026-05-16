@@ -1,0 +1,308 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" font-family="Arial, sans-serif">
+  <!-- ============ 背景 ============ -->
+  <rect width="1200" height="720" fill="#0e1117"/>
+  <text x="600" y="30" text-anchor="middle" fill="#e6edf3" font-size="20" font-weight="bold">
+    ETH/USDT 1m — 5m定方向 + 1m入场策略 进出场标注
+  </text>
+  <text x="600" y="52" text-anchor="middle" fill="#8b949e" font-size="13">
+    5m方向: 偏空 (价格 &lt; 5m HMA200, 均线下行) | 仅允许做空或观望
+  </text>
+
+  <!-- ============ 图表区 ============ -->
+  <!-- 价格刻度 (y: 90 顶, 560 底, 价格 2155 ~ 2225) -->
+  <!-- y = 90 + (2225 - price) * (470 / 70) = 90 + (2225 - price) * 6.71 -->
+
+  <!-- 网格线 + Y 轴标签 -->
+  <g stroke="#21262d" stroke-width="1" stroke-dasharray="2,3">
+    <line x1="80" y1="90"  x2="1120" y2="90"/>
+    <line x1="80" y1="157" x2="1120" y2="157"/>
+    <line x1="80" y1="224" x2="1120" y2="224"/>
+    <line x1="80" y1="291" x2="1120" y2="291"/>
+    <line x1="80" y1="358" x2="1120" y2="358"/>
+    <line x1="80" y1="425" x2="1120" y2="425"/>
+    <line x1="80" y1="492" x2="1120" y2="492"/>
+    <line x1="80" y1="559" x2="1120" y2="559"/>
+  </g>
+  <g fill="#8b949e" font-size="11" text-anchor="end">
+    <text x="75" y="94">2225</text>
+    <text x="75" y="161">2215</text>
+    <text x="75" y="228">2205</text>
+    <text x="75" y="295">2195</text>
+    <text x="75" y="362">2185</text>
+    <text x="75" y="429">2175</text>
+    <text x="75" y="496">2165</text>
+    <text x="75" y="563">2155</text>
+  </g>
+
+  <!-- ============ 关键水平参考线 ============ -->
+  <!-- 5m HMA200 区域 (~2200) -->
+  <line x1="80" y1="258" x2="1120" y2="258" stroke="#f85149" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="1125" y="262" fill="#f85149" font-size="12" font-weight="bold">5m HMA200 ≈ 2200 (主阻力)</text>
+
+  <!-- 24h 高 -->
+  <line x1="80" y1="138" x2="1120" y2="138" stroke="#6e7681" stroke-width="1" stroke-dasharray="2,4"/>
+  <text x="1125" y="142" fill="#6e7681" font-size="11">24h高 2232</text>
+
+  <!-- 24h 低 -->
+  <line x1="80" y1="498" x2="1120" y2="498" stroke="#6e7681" stroke-width="1" stroke-dasharray="2,4"/>
+  <text x="1125" y="502" fill="#6e7681" font-size="11">24h低 2161</text>
+
+  <!-- ============ 模拟K线 (基于截图走势) ============ -->
+  <!-- 急跌段: 2218 -> 2178 -->
+  <g>
+    <!-- 影线 + 实体 (绿涨红跌) -->
+    <!-- K1 -->
+    <line x1="120" y1="100" x2="120" y2="135" stroke="#3fb950" stroke-width="1"/>
+    <rect x="116" y="105" width="8" height="20" fill="#3fb950"/>
+    <!-- K2-K8 急跌 -->
+    <line x1="135" y1="115" x2="135" y2="155" stroke="#f85149" stroke-width="1"/>
+    <rect x="131" y="120" width="8" height="30" fill="#f85149"/>
+    <line x1="150" y1="140" x2="150" y2="180" stroke="#f85149" stroke-width="1"/>
+    <rect x="146" y="145" width="8" height="30" fill="#f85149"/>
+    <line x1="165" y1="160" x2="165" y2="200" stroke="#f85149" stroke-width="1"/>
+    <rect x="161" y="170" width="8" height="25" fill="#f85149"/>
+    <line x1="180" y1="180" x2="180" y2="225" stroke="#f85149" stroke-width="1"/>
+    <rect x="176" y="185" width="8" height="35" fill="#f85149"/>
+    <line x1="195" y1="200" x2="195" y2="245" stroke="#f85149" stroke-width="1"/>
+    <rect x="191" y="210" width="8" height="30" fill="#f85149"/>
+    <line x1="210" y1="225" x2="210" y2="270" stroke="#f85149" stroke-width="1"/>
+    <rect x="206" y="235" width="8" height="30" fill="#f85149"/>
+    <!-- 跌穿 5m HMA200 -->
+    <line x1="225" y1="250" x2="225" y2="305" stroke="#f85149" stroke-width="1"/>
+    <rect x="221" y="260" width="8" height="40" fill="#f85149"/>
+    <line x1="240" y1="290" x2="240" y2="350" stroke="#f85149" stroke-width="1"/>
+    <rect x="236" y="295" width="8" height="50" fill="#f85149"/>
+    <!-- 急跌底点 ~2178 -->
+    <line x1="255" y1="340" x2="255" y2="420" stroke="#f85149" stroke-width="1"/>
+    <rect x="251" y="350" width="8" height="65" fill="#f85149"/>
+    <line x1="270" y1="395" x2="270" y2="445" stroke="#f85149" stroke-width="1"/>
+    <rect x="266" y="405" width="8" height="35" fill="#f85149"/>
+
+    <!-- 反弹段 -->
+    <line x1="285" y1="395" x2="285" y2="430" stroke="#3fb950" stroke-width="1"/>
+    <rect x="281" y="400" width="8" height="25" fill="#3fb950"/>
+    <line x1="300" y1="365" x2="300" y2="410" stroke="#3fb950" stroke-width="1"/>
+    <rect x="296" y="370" width="8" height="35" fill="#3fb950"/>
+    <line x1="315" y1="335" x2="315" y2="385" stroke="#3fb950" stroke-width="1"/>
+    <rect x="311" y="340" width="8" height="40" fill="#3fb950"/>
+    <line x1="330" y1="305" x2="330" y2="355" stroke="#3fb950" stroke-width="1"/>
+    <rect x="326" y="312" width="8" height="40" fill="#3fb950"/>
+    <line x1="345" y1="290" x2="345" y2="325" stroke="#3fb950" stroke-width="1"/>
+    <rect x="341" y="298" width="8" height="22" fill="#3fb950"/>
+
+    <!-- 反弹高点 (碰到1m HMA200/Supertrend 失败) - 入场点A区 -->
+    <line x1="360" y1="285" x2="360" y2="320" stroke="#f85149" stroke-width="1"/>
+    <rect x="356" y="290" width="8" height="20" fill="#f85149"/>
+    <line x1="375" y1="295" x2="375" y2="335" stroke="#f85149" stroke-width="1"/>
+    <rect x="371" y="305" width="8" height="25" fill="#f85149"/>
+    <line x1="390" y1="320" x2="390" y2="365" stroke="#f85149" stroke-width="1"/>
+    <rect x="386" y="325" width="8" height="35" fill="#f85149"/>
+    <line x1="405" y1="345" x2="405" y2="395" stroke="#f85149" stroke-width="1"/>
+    <rect x="401" y="350" width="8" height="40" fill="#f85149"/>
+
+    <!-- 二次下探到 ~2175 -->
+    <line x1="420" y1="380" x2="420" y2="425" stroke="#f85149" stroke-width="1"/>
+    <rect x="416" y="385" width="8" height="35" fill="#f85149"/>
+    <line x1="435" y1="395" x2="435" y2="440" stroke="#f85149" stroke-width="1"/>
+    <rect x="431" y="400" width="8" height="35" fill="#f85149"/>
+
+    <!-- 横盘整理段 -->
+    <line x1="450" y1="395" x2="450" y2="430" stroke="#3fb950" stroke-width="1"/>
+    <rect x="446" y="402" width="8" height="22" fill="#3fb950"/>
+    <line x1="465" y1="385" x2="465" y2="420" stroke="#f85149" stroke-width="1"/>
+    <rect x="461" y="392" width="8" height="22" fill="#f85149"/>
+    <line x1="480" y1="395" x2="480" y2="425" stroke="#3fb950" stroke-width="1"/>
+    <rect x="476" y="402" width="8" height="20" fill="#3fb950"/>
+    <line x1="495" y1="390" x2="495" y2="420" stroke="#f85149" stroke-width="1"/>
+    <rect x="491" y="395" width="8" height="20" fill="#f85149"/>
+    <line x1="510" y1="385" x2="510" y2="420" stroke="#3fb950" stroke-width="1"/>
+    <rect x="506" y="392" width="8" height="22" fill="#3fb950"/>
+    <line x1="525" y1="378" x2="525" y2="415" stroke="#3fb950" stroke-width="1"/>
+    <rect x="521" y="385" width="8" height="22" fill="#3fb950"/>
+    <line x1="540" y1="375" x2="540" y2="410" stroke="#f85149" stroke-width="1"/>
+    <rect x="536" y="382" width="8" height="20" fill="#f85149"/>
+    <line x1="555" y1="380" x2="555" y2="415" stroke="#3fb950" stroke-width="1"/>
+    <rect x="551" y="388" width="8" height="20" fill="#3fb950"/>
+    <line x1="570" y1="372" x2="570" y2="408" stroke="#3fb950" stroke-width="1"/>
+    <rect x="566" y="378" width="8" height="22" fill="#3fb950"/>
+    <line x1="585" y1="368" x2="585" y2="402" stroke="#3fb950" stroke-width="1"/>
+    <rect x="581" y="375" width="8" height="20" fill="#3fb950"/>
+    <line x1="600" y1="370" x2="600" y2="400" stroke="#f85149" stroke-width="1"/>
+    <rect x="596" y="378" width="8" height="18" fill="#f85149"/>
+    <line x1="615" y1="368" x2="615" y2="398" stroke="#3fb950" stroke-width="1"/>
+    <rect x="611" y="375" width="8" height="20" fill="#3fb950"/>
+    <line x1="630" y1="365" x2="630" y2="395" stroke="#f85149" stroke-width="1"/>
+    <rect x="626" y="372" width="8" height="18" fill="#f85149"/>
+    <line x1="645" y1="368" x2="645" y2="395" stroke="#3fb950" stroke-width="1"/>
+    <rect x="641" y="375" width="8" height="18" fill="#3fb950"/>
+    <line x1="660" y1="365" x2="660" y2="392" stroke="#3fb950" stroke-width="1"/>
+    <rect x="656" y="370" width="8" height="20" fill="#3fb950"/>
+    <line x1="675" y1="362" x2="675" y2="392" stroke="#f85149" stroke-width="1"/>
+    <rect x="671" y="370" width="8" height="18" fill="#f85149"/>
+    <line x1="690" y1="365" x2="690" y2="395" stroke="#3fb950" stroke-width="1"/>
+    <rect x="686" y="372" width="8" height="20" fill="#3fb950"/>
+    <line x1="705" y1="370" x2="705" y2="400" stroke="#f85149" stroke-width="1"/>
+    <rect x="701" y="378" width="8" height="20" fill="#f85149"/>
+    <line x1="720" y1="365" x2="720" y2="395" stroke="#3fb950" stroke-width="1"/>
+    <rect x="716" y="372" width="8" height="20" fill="#3fb950"/>
+
+    <!-- 右侧上升段 -->
+    <line x1="735" y1="358" x2="735" y2="385" stroke="#3fb950" stroke-width="1"/>
+    <rect x="731" y="362" width="8" height="20" fill="#3fb950"/>
+    <line x1="750" y1="355" x2="750" y2="382" stroke="#3fb950" stroke-width="1"/>
+    <rect x="746" y="358" width="8" height="20" fill="#3fb950"/>
+    <line x1="765" y1="350" x2="765" y2="378" stroke="#3fb950" stroke-width="1"/>
+    <rect x="761" y="355" width="8" height="20" fill="#3fb950"/>
+    <line x1="780" y1="345" x2="780" y2="372" stroke="#3fb950" stroke-width="1"/>
+    <rect x="776" y="350" width="8" height="20" fill="#3fb950"/>
+    <line x1="795" y1="340" x2="795" y2="368" stroke="#3fb950" stroke-width="1"/>
+    <rect x="791" y="345" width="8" height="20" fill="#3fb950"/>
+    <line x1="810" y1="335" x2="810" y2="365" stroke="#3fb950" stroke-width="1"/>
+    <rect x="806" y="340" width="8" height="22" fill="#3fb950"/>
+    <line x1="825" y1="330" x2="825" y2="360" stroke="#3fb950" stroke-width="1"/>
+    <rect x="821" y="338" width="8" height="20" fill="#3fb950"/>
+    <line x1="840" y1="328" x2="840" y2="358" stroke="#f85149" stroke-width="1"/>
+    <rect x="836" y="335" width="8" height="20" fill="#f85149"/>
+    <line x1="855" y1="332" x2="855" y2="362" stroke="#3fb950" stroke-width="1"/>
+    <rect x="851" y="338" width="8" height="20" fill="#3fb950"/>
+    <line x1="870" y1="328" x2="870" y2="358" stroke="#3fb950" stroke-width="1"/>
+    <rect x="866" y="335" width="8" height="20" fill="#3fb950"/>
+    <line x1="885" y1="325" x2="885" y2="355" stroke="#3fb950" stroke-width="1"/>
+    <rect x="881" y="332" width="8" height="20" fill="#3fb950"/>
+    <line x1="900" y1="328" x2="900" y2="360" stroke="#f85149" stroke-width="1"/>
+    <rect x="896" y="335" width="8" height="22" fill="#f85149"/>
+    <line x1="915" y1="325" x2="915" y2="355" stroke="#3fb950" stroke-width="1"/>
+    <rect x="911" y="332" width="8" height="20" fill="#3fb950"/>
+    <line x1="930" y1="322" x2="930" y2="352" stroke="#3fb950" stroke-width="1"/>
+    <rect x="926" y="328" width="8" height="20" fill="#3fb950"/>
+    <line x1="945" y1="325" x2="945" y2="355" stroke="#f85149" stroke-width="1"/>
+    <rect x="941" y="332" width="8" height="20" fill="#f85149"/>
+    <line x1="960" y1="328" x2="960" y2="358" stroke="#f85149" stroke-width="1"/>
+    <rect x="956" y="332" width="8" height="22" fill="#f85149"/>
+    <line x1="975" y1="332" x2="975" y2="362" stroke="#f85149" stroke-width="1"/>
+    <rect x="971" y="338" width="8" height="20" fill="#f85149"/>
+    <line x1="990" y1="335" x2="990" y2="365" stroke="#f85149" stroke-width="1"/>
+    <rect x="986" y="342" width="8" height="20" fill="#f85149"/>
+    <line x1="1005" y1="338" x2="1005" y2="368" stroke="#f85149" stroke-width="1"/>
+    <rect x="1001" y="345" width="8" height="20" fill="#f85149"/>
+    <line x1="1020" y1="340" x2="1020" y2="370" stroke="#f85149" stroke-width="1"/>
+    <rect x="1016" y="348" width="8" height="20" fill="#f85149"/>
+    <line x1="1035" y1="338" x2="1035" y2="368" stroke="#3fb950" stroke-width="1"/>
+    <rect x="1031" y="345" width="8" height="20" fill="#3fb950"/>
+    <line x1="1050" y1="335" x2="1050" y2="365" stroke="#3fb950" stroke-width="1"/>
+    <rect x="1046" y="342" width="8" height="20" fill="#3fb950"/>
+    <line x1="1065" y1="338" x2="1065" y2="368" stroke="#f85149" stroke-width="1"/>
+    <rect x="1061" y="345" width="8" height="20" fill="#f85149"/>
+    <line x1="1080" y1="340" x2="1080" y2="370" stroke="#f85149" stroke-width="1"/>
+    <rect x="1076" y="345" width="8" height="22" fill="#f85149"/>
+  </g>
+
+  <!-- ============ HMA200 蓝线 (示意) ============ -->
+  <path d="M 120 105 Q 200 200, 280 280 Q 360 320, 440 360 Q 600 380, 800 360 Q 1000 350, 1080 355"
+        fill="none" stroke="#58a6ff" stroke-width="2.5" opacity="0.9"/>
+  <text x="1085" y="358" fill="#58a6ff" font-size="11">1m HMA200</text>
+
+  <!-- ============ 标注: 入场点A (反弹失败做空) ============ -->
+  <!-- 入场价 ~2193 -->
+  <g>
+    <line x1="80" y1="305" x2="1120" y2="305" stroke="#ff7b72" stroke-width="1.5" stroke-dasharray="4,3" opacity="0.7"/>
+    <circle cx="375" cy="305" r="9" fill="#ff7b72" stroke="#fff" stroke-width="2"/>
+    <text x="375" y="310" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">A</text>
+    <rect x="395" y="278" width="220" height="58" fill="#ff7b72" opacity="0.15" stroke="#ff7b72" stroke-width="1"/>
+    <text x="405" y="294" fill="#ff7b72" font-size="12" font-weight="bold">🔽 做空入场 A</text>
+    <text x="405" y="310" fill="#e6edf3" font-size="11">价位: 2193 (反弹到HMA压制失败)</text>
+    <text x="405" y="324" fill="#e6edf3" font-size="11">触发: 1m Supertrend 重新转 sell</text>
+  </g>
+
+  <!-- 入场A 止损线 (~2197.5) -->
+  <line x1="80" y1="275" x2="1120" y2="275" stroke="#f85149" stroke-width="1" stroke-dasharray="2,4" opacity="0.7"/>
+  <text x="1125" y="278" fill="#f85149" font-size="11">⛔ A止损 2197.5 (+1.5×ATR)</text>
+
+  <!-- 入场A 止盈1 (~2186) -->
+  <line x1="80" y1="352" x2="1120" y2="352" stroke="#3fb950" stroke-width="1" stroke-dasharray="2,4" opacity="0.7"/>
+  <text x="1125" y="355" fill="#3fb950" font-size="11">💰 A止盈1 2186 (1.5R)</text>
+
+  <!-- 入场A 止盈2 (~2184) -->
+  <line x1="80" y1="365" x2="1120" y2="365" stroke="#3fb950" stroke-width="1" stroke-dasharray="2,4" opacity="0.5"/>
+  <text x="1125" y="368" fill="#3fb950" font-size="11">💰 A止盈2 2184 (2R)</text>
+
+  <!-- ============ 标注: 不应做多区域 ============ -->
+  <g>
+    <rect x="248" y="395" width="40" height="40" fill="none" stroke="#d29922" stroke-width="2" stroke-dasharray="3,3"/>
+    <line x1="288" y1="415" x2="328" y2="445" stroke="#d29922" stroke-width="1.5"/>
+    <rect x="328" y="430" width="180" height="42" fill="#d29922" opacity="0.15" stroke="#d29922" stroke-width="1"/>
+    <text x="338" y="446" fill="#d29922" font-size="11" font-weight="bold">⚠️ 不可做多</text>
+    <text x="338" y="461" fill="#e6edf3" font-size="10">5m价格&lt;HMA200, 反弹是空头反抽</text>
+  </g>
+
+  <!-- ============ 标注: 当前/观望区 ============ -->
+  <g>
+    <rect x="730" y="345" width="360" height="40" fill="#d29922" opacity="0.08" stroke="#d29922" stroke-width="1" stroke-dasharray="4,3"/>
+    <text x="910" y="365" text-anchor="middle" fill="#d29922" font-size="12" font-weight="bold">⚠️ 当前观望区: 价格缠绕HMA, ATR收窄</text>
+    <text x="910" y="380" text-anchor="middle" fill="#e6edf3" font-size="11">不开仓, 等待破位 2175 (做空B) 或反抽 2200失败 (做空)</text>
+  </g>
+
+  <!-- ============ 标注: 入场点B (破位做空, 假设场景) ============ -->
+  <g>
+    <circle cx="1080" cy="425" r="9" fill="#ff7b72" stroke="#fff" stroke-width="2" opacity="0.6"/>
+    <text x="1080" y="430" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">B?</text>
+    <line x1="80" y1="425" x2="1120" y2="425" stroke="#ff7b72" stroke-width="1" stroke-dasharray="6,4" opacity="0.5"/>
+    <text x="1125" y="428" fill="#ff7b72" font-size="11">🔽 B入场 2175 (若破位)</text>
+  </g>
+
+  <!-- B 止损 -->
+  <line x1="80" y1="395" x2="1120" y2="395" stroke="#f85149" stroke-width="1" stroke-dasharray="2,4" opacity="0.4"/>
+  <text x="1125" y="398" fill="#f85149" font-size="10" opacity="0.8">⛔ B止损 2179.5</text>
+
+  <!-- B 止盈 -->
+  <line x1="80" y1="465" x2="1120" y2="465" stroke="#3fb950" stroke-width="1" stroke-dasharray="2,4" opacity="0.4"/>
+  <text x="1125" y="468" fill="#3fb950" font-size="10" opacity="0.8">💰 B止盈 2168 (2R)</text>
+
+  <!-- ============ 当前价 ============ -->
+  <circle cx="1080" cy="370" r="5" fill="#e6edf3" stroke="#fff" stroke-width="1"/>
+  <text x="1080" y="385" text-anchor="middle" fill="#e6edf3" font-size="11" font-weight="bold">现价 2182</text>
+
+  <!-- ============ 底部图例与说明 ============ -->
+  <g transform="translate(60, 590)">
+    <rect width="1080" height="115" fill="#161b22" stroke="#30363d" stroke-width="1" rx="6"/>
+
+    <text x="20" y="22" fill="#e6edf3" font-size="13" font-weight="bold">📋 操作说明</text>
+
+    <!-- 列1 -->
+    <g transform="translate(20, 38)">
+      <text fill="#58a6ff" font-size="12" font-weight="bold">5m 方向判断</text>
+      <text y="18" fill="#e6edf3" font-size="11">价格 2182 &lt; HMA200 ≈ 2200</text>
+      <text y="34" fill="#e6edf3" font-size="11">HMA200 走平偏下 → 偏空</text>
+      <text y="50" fill="#f85149" font-size="11" font-weight="bold">→ 仅做空或观望, 禁止做多</text>
+    </g>
+
+    <!-- 列2 -->
+    <g transform="translate(290, 38)">
+      <text fill="#ff7b72" font-size="12" font-weight="bold">入场A (已发生)</text>
+      <text y="18" fill="#e6edf3" font-size="11">入场: 2193 (反弹HMA失败)</text>
+      <text y="34" fill="#e6edf3" font-size="11">止损: 2197.5 | 止盈: 2186/2184</text>
+      <text y="50" fill="#3fb950" font-size="11" font-weight="bold">✓ 已触发 1.5R-2R, 期望成功</text>
+    </g>
+
+    <!-- 列3 -->
+    <g transform="translate(560, 38)">
+      <text fill="#ff7b72" font-size="12" font-weight="bold">入场B (待触发)</text>
+      <text y="18" fill="#e6edf3" font-size="11">入场: 2175 (盘整破位)</text>
+      <text y="34" fill="#e6edf3" font-size="11">止损: 2179.5 | 止盈: 2168 (2R)</text>
+      <text y="50" fill="#d29922" font-size="11" font-weight="bold">⏳ 等待破位确认</text>
+    </g>
+
+    <!-- 列4 -->
+    <g transform="translate(820, 38)">
+      <text fill="#d29922" font-size="12" font-weight="bold">风控参数</text>
+      <text y="18" fill="#e6edf3" font-size="11">单笔风险: 0.25%-0.5%</text>
+      <text y="34" fill="#e6edf3" font-size="11">止损: 1.5×ATR ≈ 4.5 USDT</text>
+      <text y="50" fill="#e6edf3" font-size="11">日亏上限: 1.5%-2% 触发停手</text>
+    </g>
+
+    <text x="20" y="105" fill="#8b949e" font-size="10" font-style="italic">
+      * K线为根据截图走势的示意重建; ATR按当时低波段~3估算; 实盘请以最新指标读数为准
+    </text>
+  </g>
+</svg>
